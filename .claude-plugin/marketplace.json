@@ -1,0 +1,14 @@
+{
+  "name": "defaveri",
+  "description": "Marketplace de testes do Defaveri.IA para Claude.",
+  "owner": {
+    "name": "EDUARDO F DEFAVERI"
+  },
+  "plugins": [
+    {
+      "name": "defaveri-ia",
+      "source": "./defaveri-ia",
+      "description": "Treino para concursos de delegado com o acervo Defaveri."
+    }
+  ]
+}

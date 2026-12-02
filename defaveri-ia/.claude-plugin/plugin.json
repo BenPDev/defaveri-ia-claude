@@ -1,0 +1,16 @@
+{
+  "name": "defaveri-ia",
+  "displayName": "Defaveri.IA",
+  "version": "0.27.1",
+  "description": "Treine discursivas e peças práticas para concursos de delegado. Consulte exercícios e receba devolutivas com os critérios do espelho.",
+  "author": {
+    "name": "EDUARDO F DEFAVERI"
+  },
+  "homepage": "https://super-defaveri-ia.engagingflame17.chatgpt.site/",
+  "repository": "https://github.com/BenPDev/defaveri-ia-claude",
+  "icon": "./assets/gpt-icon.png",
+  "documentationUrl": "https://github.com/BenPDev/defaveri-ia-claude/blob/main/README.md",
+  "supportUrl": "https://super-defaveri-ia.engagingflame17.chatgpt.site/suporte",
+  "privacyPolicyUrl": "https://super-defaveri-ia.engagingflame17.chatgpt.site/privacidade",
+  "termsOfServiceUrl": "https://super-defaveri-ia.engagingflame17.chatgpt.site/termos"
+}

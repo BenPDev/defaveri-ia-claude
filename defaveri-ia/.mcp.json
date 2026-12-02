@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "defaveri-acervo": {
+      "type": "http",
+      "url": "https://mcp.defaveriia.com.br/mcp"
+    }
+  }
+}
